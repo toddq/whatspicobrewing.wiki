@@ -1,0 +1,1 @@
+PicoBrew has made substantial changes to their JSON API, breaking my app.  I'm going to document reverse engineering their new API here.
